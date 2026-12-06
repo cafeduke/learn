@@ -1,0 +1,18 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <!-- Fragment DemoD1 -->
+    <hx-partial hx:target="|#demoD1|" hx:swap="outerHTML">
+      <div id="demoD1" role="alert" class="mt-5 h-12 alert alert-info alert-soft" th:fragment="fragDemoD1">
+        <span th:text="${name}"></span>
+      </div>
+    </hx-partial>
+
+    <!-- Fragment DemoD2 -->
+    <hx-partial hx:target="|#demoD2|" hx:swap="outerHTML">
+      <div id="demoD2" role="alert" class="mt-5 h-12 alert alert-success alert-soft" th:fragment="fragDemoD2">
+        <span th:text="${count}"></span>
+      </div>
+    </hx-partial>
+  </body>
+</html>

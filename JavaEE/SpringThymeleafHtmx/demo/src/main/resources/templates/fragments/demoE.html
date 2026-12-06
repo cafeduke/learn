@@ -1,0 +1,14 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <!-- Fragment DemoD1 -->
+    <hx-partial hx:target="|#demoE1|" hx:swap="outerHTML">
+      <div th:replace="~{/fragments/demoE1 :: fragDemoE1}"></div>
+    </hx-partial>
+
+    <!-- Fragment DemoD2 -->
+    <hx-partial hx:target="|#demoE2|" hx:swap="outerHTML">
+      <div th:replace="~{/fragments/demoE2 :: fragDemoE2}"></div>
+    </hx-partial>
+  </body>
+</html>
